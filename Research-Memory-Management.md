@@ -21,3 +21,7 @@ Use a mock host object registry and counters. Test retain/release balancing, des
 Require all correctness cases to pass before comparing collectors. Record allocation throughput, collection duration distribution, live bytes, peak accounted bytes and process RSS separately, object counts, and retained roots. Use representative short-lived and long-lived objects and cyclic graphs. Measure both normal and stress modes, release builds and deterministic test configurations. Record hardware, OS, toolchain, revisions, workload, repetitions and limitations. Derive latency and footprint thresholds from independent reference-host needs before interpreting results. Compare incremental collection or hybrid reference counting only if the baseline warrants it.
 
 No prototype, benchmark, safety proof, or guarantee of frame-time performance exists yet.
+
+---
+
+[Edit source in the repository](https://github.com/m1nsook/Blackwall/blob/main/docs/research/memory-management.md)

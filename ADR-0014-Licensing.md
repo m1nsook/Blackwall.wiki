@@ -5,7 +5,7 @@ Date: 28 November 2026
 
 ## Decision
 
-Original Blackwall repository software and documentation are dual-licensed under the MIT License or Apache License, Version 2.0, at the recipient's option. SPDX expression: `MIT OR Apache-2.0`. See [LICENSE-MIT](../../LICENSE-MIT) and [LICENSE-APACHE](../../LICENSE-APACHE).
+Original Blackwall repository software and documentation are dual-licensed under the MIT License or Apache License, Version 2.0, at the recipient's option. SPDX expression: `MIT OR Apache-2.0`. See [LICENSE-MIT](https://github.com/m1nsook/Blackwall/blob/main/LICENSE-MIT) and [LICENSE-APACHE](https://github.com/m1nsook/Blackwall/blob/main/LICENSE-APACHE).
 
 Future Cargo package metadata should use `license = "MIT OR Apache-2.0"`. Third-party materials retain their applicable licenses; evaluate compatibility and preserve required notices before incorporating them. The separately developed Cyberpunk SDK is outside this decision.
 
@@ -24,3 +24,7 @@ Contributions are expected to be offered under both licenses unless explicitly a
 Include both license texts in source and applicable binary distributions; retain applicable copyright and third-party notices. Review new dependencies before adoption. Verify package license metadata as packages are introduced. Reconsider policy if a future component requires different terms, without assuming existing grants can be revoked.
 
 References: https://opensource.org/license/mit, https://www.apache.org/licenses/LICENSE-2.0, https://spdx.org/licenses/Apache-2.0.html.
+
+---
+
+[Edit source in the repository](https://github.com/m1nsook/Blackwall/blob/main/docs/decisions/0014-licensing.md)

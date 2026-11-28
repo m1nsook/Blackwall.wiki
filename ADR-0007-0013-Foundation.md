@@ -51,3 +51,7 @@ Defer module syntax and package resolution until single-file execution is correc
 - https://craftinginterpreters.com/a-bytecode-virtual-machine.html
 
 These references substantiate the comparative design concepts, not Blackwall implementation results. No experiments are claimed. Reopen an ADR when correctness, usability, portability, embedding or maintenance evidence contradicts it.
+
+---
+
+[Edit source in the repository](https://github.com/m1nsook/Blackwall/blob/main/docs/decisions/0007-0013-foundation.md)

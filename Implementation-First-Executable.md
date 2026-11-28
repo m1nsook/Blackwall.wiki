@@ -1,6 +1,6 @@
 # M0 implementation contract and acceptance gates
 
-Status: implemented for M0. See [PLANS.md](../../PLANS.md) for verification status.
+Status: implemented for M0. See [PLANS.md](https://github.com/m1nsook/Blackwall/blob/main/PLANS.md) for verification status.
 
 ## Deliverable
 
@@ -57,8 +57,12 @@ Run the add/while example from initial-language.md and compare exact stdout (Bla
 
 ## Validation commands
 
-Run the [local checks](../../CONTRIBUTING.md#local-checks) and distinguish local results from hosted CI results.
+Run the [local checks](https://github.com/m1nsook/Blackwall/blob/main/CONTRIBUTING.md#local-checks) and distinguish local results from hosted CI results.
 
 ## Exit gate
 
 Source-to-execution and all specified semantic negative cases work, diagnostics are usable, guest resource limits are exercised, and applicable checks pass. Explain deviations or missing validation in the PR. Publish no stable API or 1.0 promise. Follow with collections/heap, modules and host integration only once this slice is correct.
+
+---
+
+[Edit source in the repository](https://github.com/m1nsook/Blackwall/blob/main/docs/implementation/first-executable.md)

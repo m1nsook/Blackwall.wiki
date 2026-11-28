@@ -33,4 +33,8 @@ A guest reference does not automatically keep an externally owned object alive. 
 
 ## Validation
 
-See [memory experiments](../research/memory-management.md). Require reachability, cycle reclamation, allocation-root safety, bounded accounting, stale handle rejection, and deterministic cleanup tests before claiming support. Measure latency and throughput before choosing incremental/generational optimizations. A stop-the-world collector can pause execution; this design makes no real-time, leak-free or security guarantee. No collector, runtime or benchmark has yet been implemented.
+See [memory experiments](https://github.com/m1nsook/Blackwall/wiki/Research-Memory-Management). Require reachability, cycle reclamation, allocation-root safety, bounded accounting, stale handle rejection, and deterministic cleanup tests before claiming support. Measure latency and throughput before choosing incremental/generational optimizations. A stop-the-world collector can pause execution; this design makes no real-time, leak-free or security guarantee. No collector, runtime or benchmark has yet been implemented.
+
+---
+
+[Edit source in the repository](https://github.com/m1nsook/Blackwall/blob/main/docs/decisions/0006-memory-management.md)

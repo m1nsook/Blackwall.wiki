@@ -34,13 +34,13 @@ Record source versions, exact references, limitations and applicability in each 
 | BW-R011 | Independent reference host | Unrelated native application running the same core language |
 | BW-R012 | Distribution | Clean machine execution and cross-platform toolchain evaluation |
 
-The initial execution selection and shared comparison protocol are documented in [execution model research](execution-model.md). No benchmark has yet been performed.
+The initial execution selection and shared comparison protocol are documented in [execution model research](https://github.com/m1nsook/Blackwall/wiki/Research-Execution-Model). No benchmark has yet been performed.
 
-The initial type-system selection is in [ADR-0005](../decisions/0005-type-system.md), with planned positive and negative conformance cases in the [initial language slice](../specification/initial-language.md).
+The initial type-system selection is in [ADR-0005](https://github.com/m1nsook/Blackwall/wiki/ADR-0005-Type-System), with planned positive and negative conformance cases in the [initial language slice](https://github.com/m1nsook/Blackwall/wiki/Specification-Initial-Language).
 
-The memory strategy and its staged validation protocol are documented in [ADR-0006](../decisions/0006-memory-management.md) and [memory management research](memory-management.md).
+The memory strategy and its staged validation protocol are documented in [ADR-0006](https://github.com/m1nsook/Blackwall/wiki/ADR-0006-Memory-Management) and [memory management research](https://github.com/m1nsook/Blackwall/wiki/Research-Memory-Management).
 
-The remaining initial architecture is grouped in [foundation decisions](../decisions/0007-0013-foundation.md). The active [M0 implementation contract](../implementation/first-executable.md) defines the first shared correctness gates. Experiments remain outstanding.
+The remaining initial architecture is grouped in [foundation decisions](https://github.com/m1nsook/Blackwall/wiki/ADR-0007-0013-Foundation). The active [M0 implementation contract](https://github.com/m1nsook/Blackwall/wiki/Implementation-First-Executable) defines the first shared correctness gates. Experiments remain outstanding.
 
 ## Method
 
@@ -49,3 +49,7 @@ Start with comparable workloads and define thresholds before running benchmarks.
 Separate speculative proposals, documented external capabilities, observed experiment results and accepted decisions. Do not claim secure isolation merely because a VM or static type checker exists.
 
 The first research priority is language requirements and the executable vertical slice. Implementation choices should follow the requirements, not precede them.
+
+---
+
+[Edit source in the repository](https://github.com/m1nsook/Blackwall/blob/main/docs/research/README.md)

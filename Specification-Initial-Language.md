@@ -5,7 +5,7 @@ Date: 28 November 2026
 
 ## Design
 
-Keep the first program small enough to test from source through the VM. The [initial grammar](grammar-v0.md) defines lexical rules, operator precedence, statement termination and remaining M0 semantic details. Use braces for blocks, parentheses for calls, colon for type annotations and -> for return types. Comments: // line comments initially. No automatic string interpolation in this first slice.
+Keep the first program small enough to test from source through the VM. The [initial grammar](https://github.com/m1nsook/Blackwall/wiki/Specification-Grammar-V0) defines lexical rules, operator precedence, statement termination and remaining M0 semantic details. Use braces for blocks, parentheses for calls, colon for type annotations and -> for return types. Comments: // line comments initially. No automatic string interpolation in this first slice.
 
 Example:
 
@@ -55,4 +55,8 @@ Expected output: Blackwall, then 3, each on its own line. The minimal print is a
 | 1 / 0 | defined division-by-zero trap |
 | false && (1 / 0 == 0) | false, right operand not evaluated |
 
-The lexical grammar and initial VM contract are specified separately; exact diagnostic codes and public instruction encoding are not yet specified. See the [conformance tests](../../tests/conformance.rs) and [validation status](../../PLANS.md).
+The lexical grammar and initial VM contract are specified separately; exact diagnostic codes and public instruction encoding are not yet specified. See the [conformance tests](https://github.com/m1nsook/Blackwall/blob/main/tests/conformance.rs) and [validation status](https://github.com/m1nsook/Blackwall/blob/main/PLANS.md).
+
+---
+
+[Edit source in the repository](https://github.com/m1nsook/Blackwall/blob/main/docs/specification/initial-language.md)

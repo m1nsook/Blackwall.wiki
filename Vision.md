@@ -39,3 +39,7 @@ The original specification compiled a shared typed source into REDscript and Lua
 ## Decision authority
 
 The project owner sets product goals and delegates technical design decisions to the AI-assisted engineering process. Routine architectural choices do not require individual owner approval; document the alternatives, evidence, rationale and consequences in ADRs. Escalate changes to product scope, licensing, release commitments or material trade-offs in developer experience to the owner. The owner retains final authority and may revise any decision. Drafts and research findings do not become accepted automatically. Experimental code remains isolated until evidence is reviewed.
+
+---
+
+[Edit source in the repository](https://github.com/m1nsook/Blackwall/blob/main/docs/vision.md)

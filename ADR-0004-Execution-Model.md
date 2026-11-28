@@ -47,6 +47,10 @@ These are documented precedents, not Blackwall benchmark results.
 
 ## Validation
 
-See [execution experiments](../research/execution-model.md). Run equivalent tests for correctness and diagnostic locations, then compare stack and register prototypes and a WebAssembly candidate where justified. Reconsider if results show unacceptable embedding footprint, execution latency, implementation complexity or safety limitations. Do not interpret synthetic benchmark throughput as a game frame-time guarantee.
+See [execution experiments](https://github.com/m1nsook/Blackwall/wiki/Research-Execution-Model). Run equivalent tests for correctness and diagnostic locations, then compare stack and register prototypes and a WebAssembly candidate where justified. Reconsider if results show unacceptable embedding footprint, execution latency, implementation complexity or safety limitations. Do not interpret synthetic benchmark throughput as a game frame-time guarantee.
 
 No opcode set, implementation, benchmark or binary format has been validated yet.
+
+---
+
+[Edit source in the repository](https://github.com/m1nsook/Blackwall/blob/main/docs/decisions/0004-execution-model.md)

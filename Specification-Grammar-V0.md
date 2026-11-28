@@ -2,7 +2,7 @@
 
 Status: accepted initial implementation contract, subject to conformance validation.
 
-This document refines the syntax of the initial language slice; it is not the eventual full language grammar. See the [conformance tests](../../tests/conformance.rs) for the implemented lexer and parser.
+This document refines the syntax of the initial language slice; it is not the eventual full language grammar. See the [conformance tests](https://github.com/m1nsook/Blackwall/blob/main/tests/conformance.rs) for the implemented lexer and parser.
 
 ## Lexical rules
 
@@ -54,3 +54,7 @@ Function signatures are collected before checking bodies; top-level duplicate fu
 Int literals represent a nonnegative magnitude within Int range, except the direct unary minus on literal 9223372036854775808 yields Int minimum. Reject larger magnitudes and positive use of that exceptional literal, including inside parentheses before unary minus. Runtime checked arithmetic must not rely on Rust debug overflow behavior. Do not constant-fold arithmetic in M0, so arithmetic failures occur at execution consistently; literal range errors remain compile-time errors. Division truncates toward zero. Logical operators short-circuit left to right. String concatenation and equality follow the initial slice. print takes exactly one Int, Bool or String, returns Unit, and writes the canonical decimal/true/false/UTF-8 value followed by LF via host output. A failed output is a host I/O failure, not an unchecked panic.
 
 This contract intentionally excludes float, optional values, string interpolation, packages, user-defined types, FFI and async.
+
+---
+
+[Edit source in the repository](https://github.com/m1nsook/Blackwall/blob/main/docs/specification/grammar-v0.md)

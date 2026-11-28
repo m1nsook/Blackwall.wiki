@@ -41,3 +41,7 @@ Before stabilizing the architecture, demonstrate standalone distribution, cross-
 ## Scope
 
 This ADR authorizes the technology direction, not production implementation or an SDK repository. No compiler, runtime or API is claimed to exist yet.
+
+---
+
+[Edit source in the repository](https://github.com/m1nsook/Blackwall/blob/main/docs/decisions/0003-technology-stack.md)

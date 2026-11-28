@@ -32,4 +32,8 @@ These support the comparison, not proof of Blackwall's soundness.
 
 ## Consequences and validation
 
-The initial checker can resolve concrete types before bytecode lowering. Reject mismatched initializers, assignments, conditions, arguments, return types, immutable reassignment and unknown names before execution. Check all reachable control-flow paths for non-Unit returns. Validate identical overflow behavior across compiler build profiles. Run positive/negative conformance cases and assert diagnostic locations. No implementation, soundness proof or experimental result exists yet. Reconsider if representative programs reveal excessive annotation burden or if interoperability requires additional explicit types. See the [initial language slice](../specification/initial-language.md).
+The initial checker can resolve concrete types before bytecode lowering. Reject mismatched initializers, assignments, conditions, arguments, return types, immutable reassignment and unknown names before execution. Check all reachable control-flow paths for non-Unit returns. Validate identical overflow behavior across compiler build profiles. Run positive/negative conformance cases and assert diagnostic locations. No implementation, soundness proof or experimental result exists yet. Reconsider if representative programs reveal excessive annotation burden or if interoperability requires additional explicit types. See the [initial language slice](https://github.com/m1nsook/Blackwall/wiki/Specification-Initial-Language).
+
+---
+
+[Edit source in the repository](https://github.com/m1nsook/Blackwall/blob/main/docs/decisions/0005-type-system.md)

@@ -27,3 +27,7 @@ Provisional selection rule: retain stack VM unless an alternative meets all corr
 ## Deliverable
 
 A reproducible report with source revisions, commands, raw results, limitations and a recommendation. Keep the experimental code on research branches until reviewed. Public bytecode and native API stability remain deferred.
+
+---
+
+[Edit source in the repository](https://github.com/m1nsook/Blackwall/blob/main/docs/research/execution-model.md)
