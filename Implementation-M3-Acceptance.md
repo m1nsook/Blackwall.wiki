@@ -1,6 +1,6 @@
 # M3 — Implementation and acceptance gates
 
-Status: proposed implementation contract, not implemented.
+Status: experimental M3 contract. See [PLANS.md](https://github.com/m1nsook/Blackwall/blob/main/PLANS.md) for verification and remaining gates.
 Date: 28 November 2026
 
 Read [embedding language specification](https://github.com/m1nsook/Blackwall/wiki/Specification-Embedding-M3), [runtime ownership and ABI](https://github.com/m1nsook/Blackwall/wiki/Implementation-Native-Abi-M3), [M1 heap](https://github.com/m1nsook/Blackwall/wiki/Implementation-Managed-Heap-M1), [M2 packages](https://github.com/m1nsook/Blackwall/wiki/Implementation-Packages-M2) and [PLANS.md](https://github.com/m1nsook/Blackwall/blob/main/PLANS.md). Preserve all 84 Linux M2 tests (83 on Windows/macOS) and existing examples. One coherent milestone PR; if execution limits require a checkpoint, keep the same draft and record remaining work. Do not publish a release, change license, introduce game code or claim stable ABI/security/real-time guarantees.

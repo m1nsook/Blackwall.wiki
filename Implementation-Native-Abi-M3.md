@@ -1,6 +1,6 @@
 # M3 — Persistent runtime, resource ownership and experimental C ABI
 
-Status: proposed implementation contract, not implemented.
+Status: experimental M3 contract. See [PLANS.md](https://github.com/m1nsook/Blackwall/blob/main/PLANS.md) for verification and remaining gates.
 Date: 28 November 2026
 
 Read the [language contract](https://github.com/m1nsook/Blackwall/wiki/Specification-Embedding-M3), [managed heap contract](https://github.com/m1nsook/Blackwall/wiki/Implementation-Managed-Heap-M1) and [M2 project contract](https://github.com/m1nsook/Blackwall/wiki/Implementation-Packages-M2). The goal is an independently embeddable runtime, not a game SDK or a stable production ABI.

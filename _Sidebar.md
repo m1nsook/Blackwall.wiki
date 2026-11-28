@@ -29,6 +29,7 @@
 
 ### Implementation
 
+- [Embedding Blackwall](https://github.com/m1nsook/Blackwall/wiki/Implementation-Embedding-Guide)
 - [M0 implementation contract and acceptance gates](https://github.com/m1nsook/Blackwall/wiki/Implementation-First-Executable)
 - [M1 — Implementation and acceptance gates](https://github.com/m1nsook/Blackwall/wiki/Implementation-M1-Acceptance)
 - [M2 — Implementation and acceptance gates](https://github.com/m1nsook/Blackwall/wiki/Implementation-M2-Acceptance)
