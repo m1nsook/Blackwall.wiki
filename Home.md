@@ -14,6 +14,7 @@ The [active development plan](https://github.com/m1nsook/Blackwall/blob/main/PLA
 
 - [Initial grammar and lexical contract (M0)](https://github.com/m1nsook/Blackwall/wiki/Specification-Grammar-V0)
 - [Initial language slice](https://github.com/m1nsook/Blackwall/wiki/Specification-Initial-Language)
+- [M1 — Language expansion specification](https://github.com/m1nsook/Blackwall/wiki/Specification-Language-M1)
 
 ### Architecture decisions
 
@@ -28,6 +29,8 @@ The [active development plan](https://github.com/m1nsook/Blackwall/blob/main/PLA
 ### Implementation
 
 - [M0 implementation contract and acceptance gates](https://github.com/m1nsook/Blackwall/wiki/Implementation-First-Executable)
+- [M1 — Implementation and acceptance gates](https://github.com/m1nsook/Blackwall/wiki/Implementation-M1-Acceptance)
+- [M1 — Managed heap and runtime contract](https://github.com/m1nsook/Blackwall/wiki/Implementation-Managed-Heap-M1)
 
 ### Research
 
