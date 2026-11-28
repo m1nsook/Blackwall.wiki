@@ -1,6 +1,6 @@
 # M1 — Implementation and acceptance gates
 
-Status: ready for implementation after specification review; not implemented.
+Status: implemented on the M1 development branch. Acceptance evidence is tracked in the active plan.
 Date: 28 November 2026
 
 Implement one integrated milestone PR with focused commits. Read [M1 language specification](https://github.com/m1nsook/Blackwall/wiki/Specification-Language-M1), [managed heap contract](https://github.com/m1nsook/Blackwall/wiki/Implementation-Managed-Heap-M1), [M0 grammar](https://github.com/m1nsook/Blackwall/wiki/Specification-Grammar-V0), and the [active plan](https://github.com/m1nsook/Blackwall/blob/main/PLANS.md). Preserve existing M0 tests and behavior. A larger milestone may be split only at a tested, coherent integration boundary if agent execution or review limits genuinely require it. Do not mark M1 complete until all required gates are met.
