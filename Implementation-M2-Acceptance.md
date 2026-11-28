@@ -1,6 +1,6 @@
 # M2 — Implementation and acceptance gates
 
-Status: implementation and acceptance evidence tracked in [PLANS.md](https://github.com/m1nsook/Blackwall/blob/main/PLANS.md).
+Status: completed for M2; PR #18 merged after independent review. See PLANS.md for exact-head evidence.
 Date: 28 November 2026
 
 Implement [modules and visibility](https://github.com/m1nsook/Blackwall/wiki/Specification-Modules-M2) and [local packages and source loading](https://github.com/m1nsook/Blackwall/wiki/Implementation-Packages-M2) as one coherent milestone. Read [M1 acceptance](https://github.com/m1nsook/Blackwall/wiki/Implementation-M1-Acceptance), [managed heap](https://github.com/m1nsook/Blackwall/wiki/Implementation-Managed-Heap-M1) and [PLANS.md](https://github.com/m1nsook/Blackwall/blob/main/PLANS.md). All 49 existing tests are baseline regressions. Do not claim M2 complete before independent review and exact-head checks. Preserve the main branch as stable experimental development; if an execution session ends at a tested checkpoint, keep the same draft PR and record blockers.
